@@ -1,5 +1,5 @@
 // Isi setelah membuat project Supabase. Jangan pernah memasukkan service_role key di sini.
 window.SITE_CONFIG = {
-  supabaseUrl: "ISI_URL_PROJECT_SUPABASE",
-  supabaseAnonKey: "ISI_ANON_PUBLIC_KEY"
+  supabaseUrl: "https://etvhsqulubctnwjcgfyt.supabase.co/rest/v1/",
+  supabaseAnonKey: "sb_publishable_-bjeeVDXz19YTYhhdZVMrw_QPBlCSEc"
 };
